@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3fec29da93ec3210a345f21bdd03d60f" label="Unit" max_length="40" name="x_1629001_traini_0_unit" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element choice="1" label="Types" max_length="40" name="types" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Programmatic" value="programmatic"/>
+                <element inactive_on_update="false" label="Declarative" value="declarative"/>
+            </choice>
+        </element>
+    </element>
+</database>
